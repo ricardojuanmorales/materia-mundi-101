@@ -16,8 +16,8 @@ Este repositorio documenta tanto el **curso en construcción y montaje progresiv
 ## 🚪 Elige tu puerta de entrada
 
 - 🎓 **Estudiantes y personas curiosas:** comienza por [la travesía H1–H10](#-diez-hitos-una-historia-en-movimiento) y descubre qué preguntas organizan el aprendizaje.
-- 🧑‍🏫 **Docentes y diseñadores curriculares:** consulta [la arquitectura pedagógica](#-cómo-se-aprende-en-materia-mundi) y el [sistema de calidad](#-producir-revisar-y-aprender-del-proceso).
-- 🔬 **Investigadores en educación:** revisa [los alcances de la evidencia](#-estado-del-proyecto-corte-documental) y las fronteras entre diseño, montaje y validación empírica.
+- 🧑‍🏫 **Docentes y diseñadores curriculares:** consulta [la arquitectura pedagógica](#-cómo-se-aprende-en-materia-mundi), el [proceso de producción](#-cómo-se-producen-los-materiales) y el [sistema de calidad](#-producir-revisar-y-aprender-del-proceso).
+- 🔬 **Investigadores en educación:** revisa [los alcances de la evidencia](#-estado-actual-del-proyecto) y las fronteras entre diseño, montaje y validación empírica.
 - 🧰 **Colaboradores técnicos:** explora [la organización del repositorio](#-cómo-explorar-el-repositorio) y la [arquitectura de tres carriles](#-tres-carriles-una-gobernanza).
 - 🧭 **Quienes desean conocer el marco más amplio:** visita el [Framework Proyecto Genérico IA 1](https://github.com/ricardojuanmorales/framework-proyecto-generico-ia-1), proyecto relacionado con identidad y gobernanza propias.
 
@@ -37,6 +37,10 @@ El proyecto articula cuatro propósitos:
 4. **Investigación y mejora del diseño educativo:** conservar decisiones, criterios, revisiones y evidencias con responsabilidad docente.
 
 La aspiración es que la ciencia se experimente como una forma humana, revisable y colectiva de investigar el mundo.
+
+## 🧭 Del problema científico al material educativo
+
+El curso no comienza con una lista de conceptos para memorizar, sino con preguntas que permiten reconstruir cómo se produjo el conocimiento sobre la materia. Cada recurso tiene una función dentro de esa investigación: orientar, representar, contrastar evidencia, argumentar o integrar lo aprendido.
 
 ## 🗺️ Diez hitos, una historia en movimiento
 
@@ -122,6 +126,41 @@ El diseño procura distinguir tres niveles de participación: **núcleo**, **pro
 
 La mediación humana sigue siendo central: una imagen convincente no prueba un hecho, una simulación no es un experimento histórico y una respuesta generada por IA no adquiere por sí misma autoridad científica o curricular.
 
+## 🛠️ Cómo se producen los materiales
+
+El proceso combina diseño curricular, narrativa histórica, producción visual y revisión docente. La IA actúa como asistente de producción, no como autoridad curricular.
+
+| Etapa | Trabajo y resultado |
+|---|---|
+| 1. Intención pedagógica | Delimitar la pregunta, los objetivos, la evidencia y los límites conceptuales. |
+| 2. Microdiseño | Organizar actividades, secuencia, andamiaje y tiempo de dedicación. |
+| 3. Guion | Traducir el diseño a una secuencia de escenas, explicaciones, preguntas e interacciones. |
+| 4. Prototipo | Ensayar una muestra breve y revisar estilo, densidad conceptual y legibilidad antes de ampliar la producción. |
+| 5. Producción iterativa | Elaborar textos, ilustraciones, presentaciones y actividades por bloques revisables. |
+| 6. Validación e integración | Revisar rigor, coherencia, accesibilidad y procedencia; montar en Moodle, verificar y registrar pendientes. |
+
+```mermaid
+flowchart TD
+ A[Intención pedagógica] --> B[Microdiseño y guion]
+ B --> C[Prototipo]
+ C --> D{Revisión docente}
+ D -->|Ajustar| B
+ D -->|Continuar| E[Producción por bloques]
+ E --> F[Revisión e integración]
+ F --> G[Verificación situada y documentación]
+ G --> H[Aprendizajes para el próximo diseño]
+```
+
+### Narrativas históricas ilustradas
+
+La línea de trabajo PRLI-UH explora el repaso lúdico mediante secuencias visuales de inspiración histórica. El método procura mantener continuidad de personajes, ambientes y estilo, con una tensión conceptual reconocible y una densidad de información controlada. Se plantea una presentación maestra editable, un microprototipo y bloques de producción sujetos a revisión, evitando que la riqueza visual se convierta en carga adicional. Estos criterios describen una línea metodológica en desarrollo, no una certificación de estabilidad del proceso.
+
+### De cinco ensayos a una investigación comunicable
+
+PROEMA acompaña al estudiante desde la problematización hasta la emancipación intelectual: problematización, indagación, comprensión, sensibilización y emancipación. Las guías prácticas recientes proponen recuperar los cinco ensayos de una misma investigación para elaborar una presentación grupal de diez minutos y un artículo original individual de diez páginas. Los prompts sugeridos ayudan a organizar, contrastar y revisar argumentos; la selección de evidencia y la autoría intelectual permanecen en manos del estudiante.
+
+Consulta el [índice de las guías P1 y P2 (candidatas)](08_CURSOS_PROGRAMAS_Y_TRAYECTORIAS/CIFI3065/POST_F8/LONGITUDINALES/CIFI3065_POSTF8_CARRIL_C_GUIAS_P1-P2_INDICE_ESTADO_2026-11-20_v0.1.md).
+
 ## 🧬 Tres carriles, una gobernanza
 
 La arquitectura operativa se organiza en **A ↔ B ↔ C**:
@@ -162,7 +201,7 @@ Los mecanismos incluyen gates de decisión, control de versiones, inventarios, r
 
 ## 📍 Estado actual del proyecto
 
-**Noviembre de 2026 · Desarrollo y montaje curricular**
+**4 de diciembre de 2026 · Síntesis editorial con corte documental diferenciado**
 
 Materia Mundi 101 se encuentra en una etapa avanzada de desarrollo curricular y montaje progresivo de experiencias educativas para la enseñanza virtual de las ciencias desde una perspectiva histórica, activa y transdisciplinaria.
 
@@ -174,6 +213,8 @@ Materia Mundi 101 se encuentra en una etapa avanzada de desarrollo curricular y 
 - Establecer mecanismos de revisión docente, accesibilidad, seguimiento del aprendizaje y mejora continua.
 
 ### ¿Dónde estamos?
+
+El 20 de noviembre se documentaron las guías PROEMA P1 y P2 como candidatas para revisión docente. El estado de los hitos que sigue corresponde al corte maestro del 4 de noviembre; no constituye una reconciliación posterior de H10.
 
 Las experiencias **H1–H9** han avanzado en su desarrollo y montaje, aunque algunas conservan revisiones documentales y técnicas pendientes. **H10**, dedicado a las posibilidades y consecuencias de transformar la materia, cuenta con autorización para su planificación inicial y revisión docente, **no para producción extensa ni montaje en Moodle**.
 
@@ -231,6 +272,6 @@ El valor del proyecto no reside en aparentar que todo está terminado. Reside en
 
 ---
 
-**Estado de este documento:** `README v2.1 · INTEGRACIÓN VISUAL Y SÍNTESIS DOCENTE · PUBLICADO EN main`  
-**Fecha de elaboración y aprobación:** 17 de noviembre de 2026  
-**Referencia documental principal:** Estado Maestro CIFI 3065 v28.0 (2026-11-04) y Gate U12/H10 v1.0 aprobado.
+**Estado de este documento:** `README v3.0 · INTRODUCCIÓN CONCEPTUAL, PEDAGÓGICA Y METODOLÓGICA · PUBLICADO EN main`  
+**Fecha de actualización editorial:** 4 de diciembre de 2026  
+**Referencia documental principal:** Estado Maestro CIFI 3065 v28.0 (2026-11-04) y Gate U12/H10 v1.0 aprobado; índice de guías PROEMA P1–P2 (20 de noviembre de 2026).
