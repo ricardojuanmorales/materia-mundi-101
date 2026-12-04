@@ -46,6 +46,10 @@ El curso no comienza con una lista de conceptos para memorizar, sino con pregunt
 
 La trayectoria histórica comprende **diez hitos (H1–H10)**, correspondientes a **U03–U12**. Cada uno pregunta qué cambió en la manera de explicar, medir, representar o intervenir la materia.
 
+![H1 a H5: explicar, transformar, medir, cuantificar y modelar](21_WIKI_DOCUMENTACION_HUMANA/Recursos_Visuales/README_MATERIA_MUNDI/travesia-h1-h5.svg)
+
+![H6 a H10: representar, conectar, investigar, inferir y evaluar](21_WIKI_DOCUMENTACION_HUMANA/Recursos_Visuales/README_MATERIA_MUNDI/travesia-h6-h10.svg)
+
 | Hito | Movimiento conceptual de la trayectoria |
 |---|---|
 | **H1 · U03** | Comenzar a explicar la materia y reconocer la diversidad de explicaciones. |
@@ -80,6 +84,8 @@ Los hitos históricos proporcionan una secuencia de problemas científicos. Las 
 ## 🧠 Cómo se aprende en Materia Mundi
 
 Cada hito pertenece a una familia histórica común, sin convertirse en una copia idéntica de los anteriores:
+
+![Modelo estructural de un hito: problema histórico-epistemológico, orientación, indagación, contraste e integración](21_WIKI_DOCUMENTACION_HUMANA/Recursos_Visuales/README_MATERIA_MUNDI/modelo-hito.svg)
 
 ```text
 Bienvenida y orientación
@@ -130,6 +136,8 @@ La mediación humana sigue siendo central: una imagen convincente no prueba un h
 
 El proceso combina diseño curricular, narrativa histórica, producción visual y revisión docente. La IA actúa como asistente de producción, no como autoridad curricular.
 
+![Flujograma iterativo: intención, microdiseño, prototipo, producción, integración y retorno](21_WIKI_DOCUMENTACION_HUMANA/Recursos_Visuales/README_MATERIA_MUNDI/flujo-produccion.svg)
+
 | Etapa | Trabajo y resultado |
 |---|---|
 | 1. Intención pedagógica | Delimitar la pregunta, los objetivos, la evidencia y los límites conceptuales. |
@@ -157,6 +165,8 @@ La línea de trabajo PRLI-UH explora el repaso lúdico mediante secuencias visua
 
 ### De cinco ensayos a una investigación comunicable
 
+![Modelo PROEMA: cinco ensayos, síntesis y dos productos de comunicación científica](21_WIKI_DOCUMENTACION_HUMANA/Recursos_Visuales/README_MATERIA_MUNDI/modelo-proema.svg)
+
 PROEMA acompaña al estudiante desde la problematización hasta la emancipación intelectual: problematización, indagación, comprensión, sensibilización y emancipación. Las guías prácticas recientes proponen recuperar los cinco ensayos de una misma investigación para elaborar una presentación grupal de diez minutos y un artículo original individual de diez páginas. Los prompts sugeridos ayudan a organizar, contrastar y revisar argumentos; la selección de evidencia y la autoría intelectual permanecen en manos del estudiante.
 
 Consulta el [índice de las guías P1 y P2 (candidatas)](08_CURSOS_PROGRAMAS_Y_TRAYECTORIAS/CIFI3065/POST_F8/LONGITUDINALES/CIFI3065_POSTF8_CARRIL_C_GUIAS_P1-P2_INDICE_ESTADO_2026-11-20_v0.1.md).
@@ -164,6 +174,8 @@ Consulta el [índice de las guías P1 y P2 (candidatas)](08_CURSOS_PROGRAMAS_Y_T
 ## 🧬 Tres carriles, una gobernanza
 
 La arquitectura operativa se organiza en **A ↔ B ↔ C**:
+
+![Modelo de gobernanza: A autoriza B y C, que retornan evidencia para revisión](21_WIKI_DOCUMENTACION_HUMANA/Recursos_Visuales/README_MATERIA_MUNDI/modelo-gobernanza.svg)
 
 | Carril | Responsabilidad |
 |---|---|
@@ -231,6 +243,12 @@ La síntesis pública se basa en el [Estado Maestro v28.0](00_CONTROL_MAESTRO/ES
 
 </details>
 
+## 🖼️ Atlas visual del proyecto
+
+Las figuras de esta página son síntesis editoriales orientativas, no sustitutos del canon curricular ni evidencia de efectividad. Los seis nuevos SVG fueron elaborados para este README a partir de su contenido y del índice PROEMA; no son las ilustraciones históricas originales desarrolladas en otras conversaciones. Se conserva la denominación FEHE documentada, pendiente de reconciliación con FEHA.
+
+[Consultar los archivos vectoriales y recursos visuales](21_WIKI_DOCUMENTACION_HUMANA/Recursos_Visuales/README_MATERIA_MUNDI/).
+
 ## 📂 Cómo explorar el repositorio
 
 GitHub **`main`** es la fuente documental versionada de referencia. El proyecto utiliza una estructura de cartapacios **00–21 + 99** y activa las rutas según necesidad real, sin llenar carpetas por formalidad.
@@ -272,6 +290,6 @@ El valor del proyecto no reside en aparentar que todo está terminado. Reside en
 
 ---
 
-**Estado de este documento:** `README v3.0 · INTRODUCCIÓN CONCEPTUAL, PEDAGÓGICA Y METODOLÓGICA · PUBLICADO EN main`  
+**Estado de este documento:** `README v3.1 · INTRODUCCIÓN CONCEPTUAL, PEDAGÓGICA Y METODOLÓGICA ILUSTRADA · PUBLICADO EN main`  
 **Fecha de actualización editorial:** 4 de diciembre de 2026  
 **Referencia documental principal:** Estado Maestro CIFI 3065 v28.0 (2026-11-04) y Gate U12/H10 v1.0 aprobado; índice de guías PROEMA P1–P2 (20 de noviembre de 2026).
